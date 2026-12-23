@@ -14,7 +14,7 @@ each finding. Runs offline: the deterministic checker needs no model, no key, no
 
 ## Corpus
 
-24 real published applications, 12 US (US20xx…A1) and 12 EP (EP…A1), 392 claims, read
+24 real published applications, 12 US (US20xx…A1) and 12 EP (EP…A1), 391 claims, read
 2026-12-23. `corpus/manifest.json` records each publication number, title, publication date
 and the URL it came from. No claim is invented or edited.
 
@@ -28,18 +28,25 @@ Labelled by hand, claim by claim, by reading the claims. Labels and the reason f
 in `labels/labels.jsonl`. 19 of the 24 documents are labelled; 14 of those were read in full
 for antecedent basis, 5 were read only for dependencies.
 
-Re-measured on the identical 223 claims before and after the bare-noun fix:
+Both antecedent rows below are produced from this tree by `python3 src/ab.py`, on the same
+222 labelled claims, so the comparison is reproducible rather than remembered:
 
-| check | documents | claims | faulty claims | caught | false alarms | missed | precision | recall |
+| configuration | documents | claims | faulty claims | caught | false alarms | missed | precision | recall |
 |---|---|---|---|---|---|---|---|---|
-| antecedent basis, before | 14 | 223 | 43 | 40 | 17 | 3 | 0.70 | 0.93 |
-| antecedent basis, after | 14 | 223 | 43 | 38 | 1 | 5 | 0.97 | 0.88 |
-| broken dependencies | 19 | 294 | 48 | 48 | 0 | 0 | 1.00 | 1.00 |
+| antecedent basis, bare-noun rule off (`CI_BARE_INTRO=0`) | 14 | 222 | 43 | 40 | 6 | 3 | 0.87 | 0.93 |
+| antecedent basis, bare-noun rule on (default) | 14 | 222 | 43 | 38 | 1 | 5 | 0.974 | 0.884 |
+| broken dependencies | 19 | 293 | 48 | 48 | 0 | 0 | 1.00 | 1.00 |
 
-On the original three documents the antecedent check went 0.86/0.55 (first pass) to
-0.92/1.00 (head-noun fix) to 1.00/0.55 (current code): the rule that accepts a bare
-introduction anywhere in the claim gives back recall on that set, because five of its eleven
-faults are the "a fluid channel" then "the fluid" family, which the new rule now accepts.
+The rule costs 5 points of recall and buys 10 of precision. The five claims it gives up are
+the "a fluid channel" then "the fluid" family, which the rule now accepts; the false alarms
+it removes were references to a phrase that had been introduced bare, earlier in the claim.
+
+An earlier build measured 0.70/0.93 on the same documents. That build also reported the same
+repeated reference once per occurrence, which inflated its false alarms, so its numbers are
+not comparable with these and are not shown as a row.
+
+On the three documents scored first, the antecedent check reads 1.00/0.545 today; the five
+misses are the same family.
 
 Terminology: 2 flags corpus-wide, both true on reading; recall not measured.
 
@@ -47,9 +54,9 @@ Terminology: 2 flags corpus-wide, both true on reading; recall not measured.
 
 Every reference the idiom and measurement lists drop is written into `out/results.json`
 under the document's `suppressed` list, with the span and which list dropped it. Current
-corpus: 459 suppressed references (435 measurement/idiom nouns, 33 single adjectives, 3
-idioms). That is the count of places a fault could be hiding; a reader can open the list and
-check any of them.
+corpus: 153 suppressed references (145 measurement/idiom nouns, 7 single adjectives, 1 idiom).
+That is the count of places a fault could be hiding; a reader can open the list and check any
+of them.
 
 ## Known failures, named
 
@@ -69,9 +76,11 @@ check any of them.
 ## Withdrawn: specification support
 
 The support check is withdrawn because a term-matching proxy cannot judge support. The
-clearest case is US20250127443A1: its description is the parent continuation's text about
-open microfluidic channels and never mentions the "housing" its claims are about, so the
-lexical proxy was reporting extraction artefacts rather than drafting defects. That finding
+clearest case is US20250127443A1: its claims use "housing" 16 times across 20 claims, and its
+description, published under a title about open microfluidic channels, never uses the word
+once. Either the description is not the description of these claims, or the published record
+mixed two documents. The tool cannot tell which, and a lexical proxy reads the mismatch as
+"no basis in the description", which is the wrong answer either way. That finding
 matters more than the check did: it means any description-based check has to verify its
 description against the published document first. The check returns when the 24 descriptions
 are verified.
@@ -92,18 +101,13 @@ python3 src/evaluate.py       # scores vs labels -> out/scores.json
 python3 src/report.py         # out/report.html
 ```
 
-## Ready to publish, not published
+## Licence and requirements
 
-Nothing here is pushed or deployed. From this directory, when it is wanted:
-
-```
-make check                     # regenerates results.json, scores.json and report.html
-git init && git add . && git commit -m "Claim-integrity checker"
-git remote add origin git@github.com:imranrkhan13/claim-integrity.git && git push -u origin main
-```
-
-MIT licence (see LICENSE). Python 3.9 or later, standard library only: no install, no key,
-no network. `out/report.html` is the page to hand to a reader; it opens from the filesystem.
+MIT licence (see LICENSE). Python 3.9 or later, standard library only: no install, no key, no
+network. `make check` regenerates `out/results.json`, `out/scores.json` and `out/report.html`;
+`out/report.html` is the page to hand to a reader and opens from the filesystem.
+`python3 src/ab.py` re-runs the before/after comparison above and leaves the tree in the
+default configuration.
 
 ## The web app (web/)
 
@@ -124,7 +128,7 @@ naming the check, saying what is wrong, and giving the suggested wording. No run
 checks run when the document opens. Scores sit behind one small link.
 
 **Parity.** `scripts/parity.ts` runs the TypeScript checker over the same 24 documents and
-compares every finding with the Python reference (`out/results.json`): 24 documents, 392
+compares every finding with the Python reference (`out/results.json`): 24 documents, 391
 claims, 285 findings compared, **0 divergences**. The Python is the reference; if the two ever
 disagree the port is wrong.
 
@@ -134,13 +138,14 @@ inflated and the corpus figure is 153; and the same reference repeated inside on
 reported once per occurrence, so 291 findings were really 285 faults.
 
 **UI test.** `scripts/ui-test.ts` drives the built app in headless Chrome with puppeteer-core
-and the system browser, no download. 21 assertions, all passing: the picker lists all 24
+and the system browser, no download. 24 assertions, all passing: the picker lists all 24
 documents and opens the deep-linked one, claims and finding lines match the corpus and
 `out/results.json` exactly, the faulting spans are highlighted, the provenance line carries the
 number, date and source link, no run button exists, switching the picker re-renders the
 document, the Scores link opens two tables carrying the precision, recall and labelled counts
-from `scores.json`, the withdrawn-support paragraph and the named ceiling, and at 390 px there
-is no horizontal overflow.
+from `scores.json`, the withdrawn-support paragraph and the named ceiling, the cancelled-claim note on
+US20220240916A1, the claim 11 forward reference, and at 390 px there is no horizontal
+overflow.
 
 Not covered by the test: only three documents are opened, nothing about colour or typography,
 no keyboard or screen-reader test, and it runs against the built bundle rather than a dev server.

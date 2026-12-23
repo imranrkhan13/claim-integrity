@@ -35,13 +35,11 @@ hr{border:0;border-top:1px solid var(--line);margin:44px 0}
 
 <h3>How the antecedent check got here</h3>
 <table>
-<tr><th>stage</th><th class=n>documents</th><th class=n>claims</th><th class=n>precision</th><th class=n>recall</th></tr>
-<tr><td>first pass</td><td class=n>3</td><td class=n>45</td><td class=n>0.86</td><td class=n>0.55</td></tr>
-<tr><td>head-noun fix</td><td class=n>3</td><td class=n>45</td><td class=n>0.92</td><td class=n>1.00</td></tr>
-<tr><td>bare-noun introduction, before</td><td class=n>14</td><td class=n>223</td><td class=n>0.70</td><td class=n>0.93</td></tr>
-<tr><td><b>bare-noun introduction, after</b></td><td class=n>14</td><td class=n>223</td><td class=n><b>0.97</b></td><td class=n><b>0.88</b></td></tr>
+<tr><th>configuration</th><th class=n>documents</th><th class=n>claims</th><th class=n>precision</th><th class=n>recall</th></tr>
+<tr><td>bare-noun rule off (<code>CI_BARE_INTRO=0</code>)</td><td class=n>14</td><td class=n>222</td><td class=n>0.87</td><td class=n>0.93</td></tr>
+<tr><td><b>bare-noun rule on (shipped)</b></td><td class=n>14</td><td class=n>222</td><td class=n><b>0.97</b></td><td class=n><b>0.88</b></td></tr>
 </table>
-<p class=k>The last change removed 16 false alarms and gave up 2 catches. That trade is the whole design of the check.</p>
+<p class=k>Both rows come from <code>python3 src/ab.py</code> over the same labelled claims, so they can be re-run rather than taken on trust. The rule removed 5 false alarms (6 to 1) and gave up 2 catches (40 to 38). That trade is the whole design of the check. Two earlier passes on the first three documents read 0.86/0.55 and then 0.92/1.00; those builds are not in this tree, so those numbers cannot be re-run and are not shown as rows.</p>
 
 <h2>Two catches, with the claim text</h2>
 <h3>1. A multiple dependent claim depending on another multiple dependent claim</h3>

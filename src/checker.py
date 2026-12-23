@@ -147,6 +147,10 @@ def noun_position(before_tokens, after_tokens):
     if nxt in ('of','and','or'): return True
     return False
 
+# The bare-noun introduction rule. CI_BARE_INTRO=0 restores the pre-fix behaviour so the
+# before/after comparison in the README can be reproduced from this tree.
+BARE_INTRO = os.environ.get('CI_BARE_INTRO', '1') != '0'
+
 def introduced_anywhere(text, phrase, before_pos):
     """True if the phrase appears earlier in the claim as a bare NP head (not preceded by the/said,
     and not used as a modifier of a following noun)."""
@@ -248,7 +252,7 @@ def check_document(doc):
             # "the plurality of X" refers back to "a plurality of X"
             parts=re.split(r'\s+(?:and|or)\s+|,\s*', p) if re.search(r'\s(?:and|or)\s|,\s', p) else [p]
             ok = match_ref(p,avail) is not None or any(match_ref(q,avail) is not None for q in parts if toks(q))
-            if not ok and introduced_anywhere(c['text'], p, pos): ok=True
+            if not ok and BARE_INTRO and introduced_anywhere(c['text'], p, pos): ok=True
             if not ok:
                 faults.append({'check':'antecedent_basis','claim':c['num'],'kind':'no_antecedent',
                                'detail':f'\u201cthe {p}\u201d appears here before the claim introduces it',

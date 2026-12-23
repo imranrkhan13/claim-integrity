@@ -41,15 +41,13 @@ export default function Scores() {
 
       <h3>How the antecedent check got here</h3>
       <table className="grid">
-        <thead><tr><th>stage</th><th className="n">documents</th><th className="n">claims</th><th className="n">precision</th><th className="n">recall</th></tr></thead>
+        <thead><tr><th>configuration</th><th className="n">documents</th><th className="n">claims</th><th className="n">precision</th><th className="n">recall</th></tr></thead>
         <tbody>
-          <tr><td>first pass</td><td className="n">3</td><td className="n">45</td><td className="n">0.86</td><td className="n">0.55</td></tr>
-          <tr><td>head-noun fix</td><td className="n">3</td><td className="n">45</td><td className="n">0.92</td><td className="n">1.00</td></tr>
-          <tr><td>bare-noun introduction, before</td><td className="n">14</td><td className="n">223</td><td className="n">0.70</td><td className="n">0.93</td></tr>
-          <tr><td><b>bare-noun introduction, after</b></td><td className="n">14</td><td className="n">223</td><td className="n"><b>0.97</b></td><td className="n"><b>0.88</b></td></tr>
+          <tr><td>bare-noun rule off (<code>CI_BARE_INTRO=0</code>)</td><td className="n">14</td><td className="n">222</td><td className="n">0.87</td><td className="n">0.93</td></tr>
+          <tr><td><b>bare-noun rule on (shipped)</b></td><td className="n">14</td><td className="n">222</td><td className="n"><b>0.97</b></td><td className="n"><b>0.88</b></td></tr>
         </tbody>
       </table>
-      <p className="muted small">The last change removed 16 false alarms and gave up 2 catches. That trade is the design of the check.</p>
+      <p className="muted small">Both rows come from <code>python3 src/ab.py</code> over the same labelled claims, so they can be re-run rather than taken on trust. The rule removed 5 false alarms (6 to 1) and gave up 2 catches (40 to 38). That trade is the design of the check. Two earlier passes on the first three documents read 0.86/0.55 and then 0.92/1.00; those builds are not in this tree, so those numbers cannot be re-run and are not shown as rows.</p>
 
       <h3>The ceiling, and why it is there</h3>
       <p>Five misses remain and they are all one family: <b>“a fluid channel” followed by “the fluid”</b> (US20230233760A1 claims 1, 2, 9, 19 and 20). A term now counts as introduced if it appears anywhere earlier in the claim without “the” or “said” in front of it, and “fluid” does appear earlier. Fixing it properly means knowing which word is the head of a noun phrase, which is a part-of-speech problem rather than a pattern-matching one. <b>Treat 0.88 as the practical recall of this design.</b> The one remaining false alarm is “the following formula 1” in EP4152441A1.</p>

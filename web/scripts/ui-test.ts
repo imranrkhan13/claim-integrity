@@ -12,7 +12,8 @@ const corpus = JSON.parse(readFileSync(join(data, 'corpus.json'), 'utf8'));
 
 const types: Record<string, string> = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json' };
 const server = createServer((req, res) => {
-  const url = (req.url ?? '/').split('?')[0];
+  // Serve under /claim-integrity/ so the test exercises the same base path GitHub Pages uses.
+  const url = (req.url ?? '/').split('?')[0].replace(/^\/claim-integrity/, '') || '/';
   const file = url.startsWith('/data/') ? join(data, url.slice(6)) : join(root, normalize(url === '/' ? '/index.html' : url));
   try { const body = readFileSync(file); res.writeHead(200, { 'content-type': types[extname(file)] ?? 'application/octet-stream' }); res.end(body); }
   catch { res.writeHead(404).end('not found'); }
@@ -28,7 +29,7 @@ const docOf = (pn: string) => corpus.documents.find((d: any) => d.pub_number ===
 {
   const page = await browser.newPage();
   await page.setViewport({ width: 1000, height: 900 });
-  await page.goto('http://localhost:4188/#doc=EP2620173A1', { waitUntil: 'networkidle0' });
+  await page.goto('http://localhost:4188/claim-integrity/#doc=EP2620173A1', { waitUntil: 'networkidle0' });
   await page.waitForSelector('.claim', { timeout: 5000 });
   const options = await page.$$eval('#doc option', (els) => els.length);
   const value = await page.$eval('#doc', (el) => (el as HTMLSelectElement).value);
@@ -73,7 +74,7 @@ const docOf = (pn: string) => corpus.documents.find((d: any) => d.pub_number ===
 {
   const page = await browser.newPage();
   await page.setViewport({ width: 1000, height: 900 });
-  await page.goto('http://localhost:4188/#doc=EP2620173A1', { waitUntil: 'networkidle0' });
+  await page.goto('http://localhost:4188/claim-integrity/#doc=EP2620173A1', { waitUntil: 'networkidle0' });
   await page.waitForSelector('.claim');
   const links = await page.$$eval('button.link', (els) => els.map((e) => e.textContent));
   assert('scores sits behind one small link', links.length === 1 && /scores/i.test(links[0] ?? ''), JSON.stringify(links));
@@ -94,7 +95,7 @@ const docOf = (pn: string) => corpus.documents.find((d: any) => d.pub_number ===
 {
   const page = await browser.newPage();
   await page.setViewport({ width: 390, height: 844, isMobile: true });
-  await page.goto('http://localhost:4188/#doc=EP2620173A1', { waitUntil: 'networkidle0' });
+  await page.goto('http://localhost:4188/claim-integrity/#doc=EP2620173A1', { waitUntil: 'networkidle0' });
   await page.waitForSelector('.claim');
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   assert('phone width: no horizontal overflow', overflow <= 1, `${overflow}px`);
