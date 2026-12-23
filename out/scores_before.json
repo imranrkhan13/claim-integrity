@@ -1,0 +1,59 @@
+{
+ "baseline_three_documents": {
+  "antecedent_basis": {
+   "documents": 3,
+   "claims_labelled": 45,
+   "predicted_claims": 8,
+   "true_faulty_claims": 11,
+   "tp": 8,
+   "fp": 0,
+   "fn": 3,
+   "precision": 1.0,
+   "recall": 0.727
+  },
+  "dependencies": {
+   "documents": 3,
+   "claims_labelled": 45,
+   "predicted_claims": 9,
+   "true_faulty_claims": 9,
+   "tp": 9,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  }
+ },
+ "all_labelled": {
+  "antecedent_basis": {
+   "documents": 19,
+   "claims_labelled": 223,
+   "predicted_claims": 57,
+   "true_faulty_claims": 35,
+   "tp": 32,
+   "fp": 25,
+   "fn": 3,
+   "precision": 0.561,
+   "recall": 0.914
+  },
+  "dependencies": {
+   "documents": 19,
+   "claims_labelled": 294,
+   "predicted_claims": 48,
+   "true_faulty_claims": 48,
+   "tp": 48,
+   "fp": 0,
+   "fn": 0,
+   "precision": 1.0,
+   "recall": 1.0
+  }
+ },
+ "terminology": {
+  "predicted_claims": 2,
+  "precision": "2/2 flags verified by hand",
+  "recall": "not measured"
+ },
+ "support": {
+  "status": "withdrawn",
+  "why": "at least one corpus description does not match the claimed subject matter, so the lexical proxy cannot be trusted"
+ }
+}

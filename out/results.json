@@ -1,0 +1,3442 @@
+{
+ "documents": [
+  {
+   "pub_number": "US20230233760A1",
+   "office": "US",
+   "title": "Medical Infusion Pump for Delivery of a Fluid",
+   "claims": 20,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 13,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe flow rate\u201d appears here before the claim introduces it",
+     "span": "the flow rate",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a flow rate ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 18,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe infusion\u201d appears here before the claim introduces it",
+     "span": "the infusion",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an infusion ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [],
+   "suppressed_count": 0
+  },
+  {
+   "pub_number": "US20230076013A1",
+   "office": "US",
+   "title": "Dual/tri-band antenna array on a shared aperture",
+   "claims": 24,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 20,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe dual polarized aperture-fed stacked patch\u201d appears here before the claim introduces it",
+     "span": "the dual polarized aperture-fed stacked patch",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a dual polarized aperture-fed stacked patch ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 22,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe radio frequency transmit-receive module\u201d appears here before the claim introduces it",
+     "span": "the radio frequency transmit-receive module",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a radio frequency transmit-receive module ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 23,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe radio frequency transmit-receive module\u201d appears here before the claim introduces it",
+     "span": "the radio frequency transmit-receive module",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a radio frequency transmit-receive module ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 24,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe radio frequency transmit-receive module\u201d appears here before the claim introduces it",
+     "span": "the radio frequency transmit-receive module",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a radio frequency transmit-receive module ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "terminology",
+     "claim": 17,
+     "kind": "variant_forms",
+     "detail": "\u201cdual band array antenna\u201d and \u201cdual-band array antenna\u201d are the same term written two ways (claims [17, 18, 19, 20] / [16])",
+     "span": "dual band array antenna | dual-band array antenna",
+     "suggestion": "Use one form of the term throughout the claims.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "terminology",
+     "claim": 6,
+     "kind": "variant_forms",
+     "detail": "\u201cdual polarized magneto-electric dipole antennas\u201d and \u201cdual-polarized magneto-electric dipole antennas\u201d are the same term written two ways (claims [6] / [1, 7, 9, 16])",
+     "span": "dual polarized magneto-electric dipole antennas | dual-polarized magneto-electric dipole antennas",
+     "suggestion": "Use one form of the term throughout the claims.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [],
+   "suppressed_count": 0
+  },
+  {
+   "pub_number": "US20240234613A1",
+   "office": "US",
+   "title": "Solar cell and photovoltaic module",
+   "claims": 20,
+   "faults": [],
+   "suppressed": [
+    {
+     "span": "the back surface of the substrate",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the front surface",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the front surface of the substrate",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the back surface of the substrate",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the back surface of the substrate",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 5
+  },
+  {
+   "pub_number": "US20250127443A1",
+   "office": "US",
+   "title": "Methods, systems, and devices relating to open microfluidic channels",
+   "claims": 20,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 2,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe puncture therethrough\u201d appears here before the claim introduces it",
+     "span": "the puncture therethrough",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a puncture therethrough ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 15,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe lumen\u201d appears here before the claim introduces it",
+     "span": "the lumen",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a lumen ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 17,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe puncture therethrough\u201d appears here before the claim introduces it",
+     "span": "the puncture therethrough",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a puncture therethrough ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 20,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe puncture therethrough\u201d appears here before the claim introduces it",
+     "span": "the puncture therethrough",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a puncture therethrough ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the skin of the subject",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the skin of the subject",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the skin of the subject",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 3
+  },
+  {
+   "pub_number": "US20170263975A1",
+   "office": "US",
+   "title": "Batteries including solid and liquid electrolyte",
+   "claims": 20,
+   "faults": [],
+   "suppressed": [
+    {
+     "span": "the volume ratio of solid electrolyte",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 1
+  },
+  {
+   "pub_number": "US20220240916A1",
+   "office": "US",
+   "title": "Surgical instrument set for use during unilateral biportal endoscopy",
+   "claims": 18,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "forward_reference",
+     "detail": "claim 11 depends on claim 20, which comes later",
+     "span": "claim 20",
+     "suggestion": "A claim may only depend on an earlier claim; renumber or reverse the dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "forward_reference",
+     "detail": "claim 12 depends on claim 21, which comes later",
+     "span": "claim 21",
+     "suggestion": "A claim may only depend on an earlier claim; renumber or reverse the dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe pathways\u201d appears here before the claim introduces it",
+     "span": "the pathways",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a pathways ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe body\u201d appears here before the claim introduces it",
+     "span": "the body",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a body ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe pathways\u201d appears here before the claim introduces it",
+     "span": "the pathways",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a pathways ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 9,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe body\u201d appears here before the claim introduces it",
+     "span": "the body",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a body ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 10,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe body\u201d appears here before the claim introduces it",
+     "span": "the body",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a body ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 11,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe body\u201d appears here before the claim introduces it",
+     "span": "the body",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a body ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 12,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe pathways\u201d appears here before the claim introduces it",
+     "span": "the pathways",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a pathways ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 13,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe pathways\u201d appears here before the claim introduces it",
+     "span": "the pathways",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a pathways ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 23,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe guide tube\u201d appears here before the claim introduces it",
+     "span": "the guide tube",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a guide tube ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the surface of the electrode tip",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the rear end of the guide",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the rear end of the guide",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the inner circumferential surface of the",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 4
+  },
+  {
+   "pub_number": "US20190112047A1",
+   "office": "US",
+   "title": "Aerodynamic drone using airfoil-designed fuselages and associated parts",
+   "claims": 20,
+   "faults": [],
+   "suppressed": [
+    {
+     "span": "the number of connecting arms is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of motor mounts is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of propellers is four",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of connecting arms is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of motor mounts is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of propellers is four",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of connecting arms is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of motor mounts is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of propellers is four",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the two connecting arms is an",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of connecting arms is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of motor mounts is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the number of propellers is four",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 13
+  },
+  {
+   "pub_number": "US20210348000A1",
+   "office": "US",
+   "title": "Zinc-rich waterborne epoxy coating composition and methods",
+   "claims": 21,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 2,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe cured film\u201d appears here before the claim introduces it",
+     "span": "the cured film",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a cured film ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 5,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe cured film\u201d appears here before the claim introduces it",
+     "span": "the cured film",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a cured film ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 11,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe extender\u201d appears here before the claim introduces it",
+     "span": "the extender",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an extender ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the combined first",
+     "reason": "single adjective, not a noun"
+    },
+    {
+     "span": "the uniform mixture comprises a stoichiometric",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the following",
+     "reason": "idiom list"
+    }
+   ],
+   "suppressed_count": 3
+  },
+  {
+   "pub_number": "US20180111086A1",
+   "office": "US",
+   "title": "Hydrocarbon injection through small pore cu-zeolite catalyst \n     ",
+   "claims": 18,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 5,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe gas flow relative\u201d appears here before the claim introduces it",
+     "span": "the gas flow relative",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a gas flow relative ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe inlet side\u201d appears here before the claim introduces it",
+     "span": "the inlet side",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an inlet side ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe outlet side\u201d appears here before the claim introduces it",
+     "span": "the outlet side",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an outlet side ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the group consisting of a diesel",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 1
+  },
+  {
+   "pub_number": "US20240245337A1",
+   "office": "US",
+   "title": "Devices and Methods for Analyzing Electrocardiogram (ECG) signals for Artifact and Notification of Culprit Electrode \n       ",
+   "claims": 20,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe detecting\u201d appears here before the claim introduces it",
+     "span": "the detecting",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a detecting ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 2,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe receiving\u201d appears here before the claim introduces it",
+     "span": "the receiving",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a receiving ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 3,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe receiving\u201d appears here before the claim introduces it",
+     "span": "the receiving",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a receiving ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 9,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe groups\u201d appears here before the claim introduces it",
+     "span": "the groups",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a groups ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 9,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe preset combinations\u201d appears here before the claim introduces it",
+     "span": "the preset combinations",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a preset combinations ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 15,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe receiving\u201d appears here before the claim introduces it",
+     "span": "the receiving",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a receiving ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 16,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe detecting\u201d appears here before the claim introduces it",
+     "span": "the detecting",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a detecting ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 19,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe detecting\u201d appears here before the claim introduces it",
+     "span": "the detecting",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a detecting ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the group",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of voltage values comprises",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of voltage values comprises",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of voltage values comprises",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of voltage values comprises",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group of leads by utilizing",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 9
+  },
+  {
+   "pub_number": "US20120207954A1",
+   "office": "US",
+   "title": "Laminate for packaging hygroscopic materials, pouches made therefrom, and method for manufacturing same \n       ",
+   "claims": 19,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 5,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe polymeric material\u201d appears here before the claim introduces it",
+     "span": "the polymeric material",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a polymeric material ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 13,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe polymeric material\u201d appears here before the claim introduces it",
+     "span": "the polymeric material",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a polymeric material ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 19,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe opposing edges\u201d appears here before the claim introduces it",
+     "span": "the opposing edges",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an opposing edges ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 19,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe overlapping edges\u201d appears here before the claim introduces it",
+     "span": "the overlapping edges",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an overlapping edges ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "said metallized surface is adhered to",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said metallized surface is adhered to",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said metallized surface is adhered to",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said heat sealable surface of said",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said bottom end with heat or",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 5
+  },
+  {
+   "pub_number": "US20160097022A1",
+   "office": "US",
+   "title": "Enzyme Solubility in Liquid Detergent and Use of Detergent Composition \n     ",
+   "claims": 12,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 40,
+     "kind": "missing_claim",
+     "detail": "claim 40 depends on claim 21, which is not in this claim set",
+     "span": "claim 21",
+     "suggestion": "Correct the dependency to a claim that exists in this claim set, or restore the cancelled claim.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 32,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe detergent\u201d appears here before the claim introduces it",
+     "span": "the detergent",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a detergent ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 33,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe water content\u201d appears here before the claim introduces it",
+     "span": "the water content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a water content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the solubility of an enzyme in",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 2-35",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 4-30",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of water",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 2-35",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 3-30",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 4-30",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of amylase",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 8
+  },
+  {
+   "pub_number": "EP4098178A1",
+   "office": "EP",
+   "title": "Optical physiological sensor modules with reduced signal noise \n       ",
+   "claims": 15,
+   "faults": [],
+   "suppressed": [
+    {
+     "span": "the skin of a subject",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the skin of the subject via",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the skin by a distance up",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the proximal and distal ends of",
+     "reason": "single adjective, not a noun"
+    },
+    {
+     "span": "the distal end of at least",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the distal end of at least",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 6
+  },
+  {
+   "pub_number": "EP4354523A1",
+   "office": "EP",
+   "title": "Semi-transparent bifacial photovoltaic module with rear irradiance concentrators \n       ",
+   "claims": 8,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 2,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe crossed compound parabolic type\u201d appears here before the claim introduces it",
+     "span": "the crossed compound parabolic type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a crossed compound parabolic type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 3,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe compound parabolic type\u201d appears here before the claim introduces it",
+     "span": "the compound parabolic type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a compound parabolic type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 4,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe compound parabolic type\u201d appears here before the claim introduces it",
+     "span": "the compound parabolic type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a compound parabolic type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 5,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe crossed v channel type\u201d appears here before the claim introduces it",
+     "span": "the crossed v channel type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a crossed v channel type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe polygonal compound parabolic type\u201d appears here before the claim introduces it",
+     "span": "the polygonal compound parabolic type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a polygonal compound parabolic type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 7,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe square elliptical hyperboloid type\u201d appears here before the claim introduces it",
+     "span": "the square elliptical hyperboloid type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a square elliptical hyperboloid type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe compound parabolic revolution type\u201d appears here before the claim introduces it",
+     "span": "the compound parabolic revolution type",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a compound parabolic revolution type ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [],
+   "suppressed_count": 0
+  },
+  {
+   "pub_number": "EP4297141A1",
+   "office": "EP",
+   "title": "Porous frame-based solid electrolyte membrane, method for manufacturing same, and all-solid-state battery comprising same \n       ",
+   "claims": 17,
+   "faults": [],
+   "suppressed": [
+    {
+     "span": "the thickness of the porous frame",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the both surfaces of the porous",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pores",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the thickness of the insulation layer",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the thickness of the porous frame",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the thickness of the insulation layers",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the composition ratio of the solid",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pore is circular",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the diameter of the pore is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the distance from the center of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pore to the center of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the most adjacent pore is 0",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture on the surface of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture further comprises a cosolvent",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the providing of the mixture on",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the surface of the porous frame",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture on the both surfaces",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pores",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the providing of the mixture on",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the surface of the porous frame",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pores",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture including solid electrolyte particles",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the aprotic or non-polar solvent includes",
+     "reason": "single adjective, not a noun"
+    },
+    {
+     "span": "the composition ratio of the mixture",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the aprotic or non-polar solvent is",
+     "reason": "single adjective, not a noun"
+    },
+    {
+     "span": "the providing of the mixture on",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the surface of the porous frame",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture added with the aprotic",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the both surfaces of the porous",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the inner surfaces of the pores",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture added with the aprotic",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the mixture to manufacture a solid",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the providing of the mixture on",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the surface of the porous frame",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pores",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 37
+  },
+  {
+   "pub_number": "EP4199347A1",
+   "office": "EP",
+   "title": "Arrangements of substrings in photovoltaic modules \n       ",
+   "claims": 15,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 4,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 4 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 5,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 5 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 5,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 5 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 13",
+     "span": "claim 13",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 13",
+     "span": "claim 13",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 14",
+     "span": "claim 14",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [],
+   "suppressed_count": 0
+  },
+  {
+   "pub_number": "EP4152441A1",
+   "office": "EP",
+   "title": "All-solid-state battery comprising silicon (si) as anode active material \n     ",
+   "claims": 20,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 11,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe transition metal\u201d appears here before the claim introduces it",
+     "span": "the transition metal",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a transition metal ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 14,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe following formula 1\u201d appears here before the claim introduces it",
+     "span": "the following formula 1",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a following formula 1 ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the cycle proceeds of 25 vol",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 1
+  },
+  {
+   "pub_number": "EP4137464A1",
+   "office": "EP",
+   "title": "Sewage treatment system \n       ",
+   "claims": 9,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe dehydrated sludge\u201d appears here before the claim introduces it",
+     "span": "the dehydrated sludge",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a dehydrated sludge ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe hydrated sludge\u201d appears here before the claim introduces it",
+     "span": "the hydrated sludge",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a hydrated sludge ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 2,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe water\u201d appears here before the claim introduces it",
+     "span": "the water",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a water ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 3,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe water\u201d appears here before the claim introduces it",
+     "span": "the water",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a water ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 5,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe water\u201d appears here before the claim introduces it",
+     "span": "the water",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a water ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe oxygen\u201d appears here before the claim introduces it",
+     "span": "the oxygen",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an oxygen ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 7,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe water\u201d appears here before the claim introduces it",
+     "span": "the water",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a water ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 7,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe spores\u201d appears here before the claim introduces it",
+     "span": "the spores",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a spores ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe aerobic microbes include\u201d appears here before the claim introduces it",
+     "span": "the aerobic microbes include",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an aerobic microbes include ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe class bacilli\u201d appears here before the claim introduces it",
+     "span": "the class bacilli",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a class bacilli ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe class actinobacteria\u201d appears here before the claim introduces it",
+     "span": "the class actinobacteria",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a class actinobacteria ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe phylum chloroflexi\u201d appears here before the claim introduces it",
+     "span": "the phylum chloroflexi",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a phylum chloroflexi ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 9,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe phylum proteobacteria\u201d appears here before the claim introduces it",
+     "span": "the phylum proteobacteria",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a phylum proteobacteria ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 9,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe phylum bacteroidetes\u201d appears here before the claim introduces it",
+     "span": "the phylum bacteroidetes",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a phylum bacteroidetes ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the range of 10",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 1 to 10",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the range of 15",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the anaerobic and facultative anaerobic microbes",
+     "reason": "single adjective, not a noun"
+    }
+   ],
+   "suppressed_count": 5
+  },
+  {
+   "pub_number": "EP4049974A1",
+   "office": "EP",
+   "title": "Lithium ion conductive solid electrolyte and production method for lithium ion conductive solid electrolyte \n       ",
+   "claims": 6,
+   "faults": [],
+   "suppressed": [
+    {
+     "span": "the amount by volume of the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total amount of the lithium",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the temperature of heating in the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the boiling point of said at",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the decomposition temperature of the polymer",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the temperature of heating in the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the boiling point of at least",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the boiling point of at least",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pressure of pressurization in the",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 9
+  },
+  {
+   "pub_number": "EP3821844A1",
+   "office": "EP",
+   "title": "System for determining an optimal position of a surgical instrument relative to a patient's bone tracker \n       ",
+   "claims": 15,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 5,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 5 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe bone\u201d appears here before the claim introduces it",
+     "span": "the bone",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a bone ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe coordinate\u201d appears here before the claim introduces it",
+     "span": "the coordinate",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a coordinate ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 2,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe coordinate\u201d appears here before the claim introduces it",
+     "span": "the coordinate",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a coordinate ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 3,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe patient\u201d appears here before the claim introduces it",
+     "span": "the patient",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a patient ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 4,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe patient\u201d appears here before the claim introduces it",
+     "span": "the patient",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a patient ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe patient\u201d appears here before the claim introduces it",
+     "span": "the patient",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a patient ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 12,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe patient\u201d appears here before the claim introduces it",
+     "span": "the patient",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a patient ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 14,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe planning\u201d appears here before the claim introduces it",
+     "span": "the planning",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a planning ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 15,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe bone\u201d appears here before the claim introduces it",
+     "span": "the bone",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a bone ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the medical imaging system and localization",
+     "reason": "single adjective, not a noun"
+    }
+   ],
+   "suppressed_count": 1
+  },
+  {
+   "pub_number": "EP3786272A1",
+   "office": "EP",
+   "title": "Unit dose liquid laundry detergent composition \n       ",
+   "claims": 15,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 4,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 4 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 5,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 5 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 5,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 5 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 7,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 7 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 14,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 14 depends on several claims, and so does claim 13",
+     "span": "claim 13",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 5",
+     "span": "claim 5",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 7",
+     "span": "claim 7",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 13",
+     "span": "claim 13",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 15,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 15 depends on several claims, and so does claim 14",
+     "span": "claim 14",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe content\u201d appears here before the claim introduces it",
+     "span": "the content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 4,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe content\u201d appears here before the claim introduces it",
+     "span": "the content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 6,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe content\u201d appears here before the claim introduces it",
+     "span": "the content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 7,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe content\u201d appears here before the claim introduces it",
+     "span": "the content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 8,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe content\u201d appears here before the claim introduces it",
+     "span": "the content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 10,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe content\u201d appears here before the claim introduces it",
+     "span": "the content",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a content ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the group of monohydric C1-C8 alcohols",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of alkali",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the amount of the combination of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the amount of the combination of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the combination of organic solvents is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of methanol",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the total weight of the composition",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of protease",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of soil repellent",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group comprising sequestering agent",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 17
+  },
+  {
+   "pub_number": "EP3379621A1",
+   "office": "EP",
+   "title": "Electrode group, secondary battery, battery pack and vehicle \n       ",
+   "claims": 12,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 4,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 4 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "The electrode group according to claim",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the average particle size of the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the average particle size of the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the average particle size of the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "The electrode group according to claim",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the average particle size of the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the average particle size of the",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "The electrode group according to any",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "The electrode group according to claim",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the group consisting of particles of",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the electrode group according to any",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the electrode group",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the plural of the secondary batteries",
+     "reason": "single adjective, not a noun"
+    }
+   ],
+   "suppressed_count": 13
+  },
+  {
+   "pub_number": "EP4059769A1",
+   "office": "EP",
+   "title": "Cloud-device synergy-based battery management system, vehicle, and battery management method \n       ",
+   "claims": 14,
+   "faults": [
+    {
+     "check": "antecedent_basis",
+     "claim": 10,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe updating\u201d appears here before the claim introduces it",
+     "span": "the updating",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an updating ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 11,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe updating\u201d appears here before the claim introduces it",
+     "span": "the updating",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an updating ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 14,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe sending\u201d appears here before the claim introduces it",
+     "span": "the sending",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a sending ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [],
+   "suppressed_count": 0
+  },
+  {
+   "pub_number": "EP2620173A1",
+   "office": "EP",
+   "title": "Intravenous infusion pump system \n       ",
+   "claims": 13,
+   "faults": [
+    {
+     "check": "dependencies",
+     "claim": 4,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 4 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 6,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 6 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 8,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 8 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 9,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 9 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 10,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 10 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 11,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 11 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 12,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 12 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 3",
+     "span": "claim 3",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 4",
+     "span": "claim 4",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 6",
+     "span": "claim 6",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 8",
+     "span": "claim 8",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 9",
+     "span": "claim 9",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 10",
+     "span": "claim 10",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 11",
+     "span": "claim 11",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "dependencies",
+     "claim": 13,
+     "kind": "multiple_dependent_on_multiple",
+     "detail": "claim 13 depends on several claims, and so does claim 12",
+     "span": "claim 12",
+     "suggestion": "A multiple dependent claim may not refer to another multiple dependent claim. Either make this claim single-dependent, or rewrite the referenced claim as a single dependency.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe intravenous infusion\u201d appears here before the claim introduces it",
+     "span": "the intravenous infusion",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an intravenous infusion ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 1,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe control\u201d appears here before the claim introduces it",
+     "span": "the control",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"a control ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    },
+    {
+     "check": "antecedent_basis",
+     "claim": 10,
+     "kind": "no_antecedent",
+     "detail": "\u201cthe installer\u201d appears here before the claim introduces it",
+     "span": "the installer",
+     "suggestion": "Introduce the term at its first use in this claim, e.g. \"an installer ...\", or point the reference at the term as it was introduced.",
+     "suggestion_source": "template"
+    }
+   ],
+   "suppressed": [
+    {
+     "span": "the bolus volume",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the bolus volume",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the maximum infusion pressure",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the set maximum infusion pressure",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the pressure sensed by said pressure",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said pressure sensor senses a pressure",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said air sensor senses the presence",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the set bolus volume",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said pre-programmed absolute maximum pressure is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "said pre-programmed absolute maximum pressure is",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the preceding claims",
+     "reason": "measurement/idiom noun list"
+    },
+    {
+     "span": "the preceding claims",
+     "reason": "measurement/idiom noun list"
+    }
+   ],
+   "suppressed_count": 12
+  }
+ ],
+ "checks": {
+  "antecedent_basis": "deterministic",
+  "dependencies": "deterministic",
+  "terminology": "deterministic",
+  "support": "lexical proxy (deterministic); model pass not run"
+ },
+ "suppressed_total": 153,
+ "notes": "Suggestions are shown to a person; nothing is edited automatically."
+}

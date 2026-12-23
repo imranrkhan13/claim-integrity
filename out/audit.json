@@ -1,0 +1,323 @@
+[
+ {
+  "pub_number": "US20230233760A1",
+  "office": "US",
+  "first": 1,
+  "last": 20,
+  "count": 20,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20230076013A1",
+  "office": "US",
+  "first": 1,
+  "last": 24,
+  "count": 24,
+  "canceled": [
+   [
+    25,
+    43
+   ]
+  ],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20240234613A1",
+  "office": "US",
+  "first": 1,
+  "last": 20,
+  "count": 20,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20250127443A1",
+  "office": "US",
+  "first": 2,
+  "last": 21,
+  "count": 20,
+  "canceled": [
+   [
+    1,
+    1
+   ]
+  ],
+  "gaps": [
+   1
+  ],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20170263975A1",
+  "office": "US",
+  "first": 1,
+  "last": 20,
+  "count": 20,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20220240916A1",
+  "office": "US",
+  "first": 6,
+  "last": 23,
+  "count": 18,
+  "canceled": [
+   [
+    1,
+    5
+   ]
+  ],
+  "gaps": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20190112047A1",
+  "office": "US",
+  "first": 1,
+  "last": 20,
+  "count": 20,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20210348000A1",
+  "office": "US",
+  "first": 1,
+  "last": 21,
+  "count": 21,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20180111086A1",
+  "office": "US",
+  "first": 1,
+  "last": 18,
+  "count": 18,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20240245337A1",
+  "office": "US",
+  "first": 1,
+  "last": 20,
+  "count": 20,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20120207954A1",
+  "office": "US",
+  "first": 1,
+  "last": 19,
+  "count": 19,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "US20160097022A1",
+  "office": "US",
+  "first": 29,
+  "last": 40,
+  "count": 12,
+  "canceled": [
+   [
+    1,
+    28
+   ]
+  ],
+  "gaps": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28
+  ],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4098178A1",
+  "office": "EP",
+  "first": 1,
+  "last": 15,
+  "count": 15,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4354523A1",
+  "office": "EP",
+  "first": 1,
+  "last": 8,
+  "count": 8,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4297141A1",
+  "office": "EP",
+  "first": 1,
+  "last": 17,
+  "count": 17,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4199347A1",
+  "office": "EP",
+  "first": 1,
+  "last": 15,
+  "count": 15,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4152441A1",
+  "office": "EP",
+  "first": 1,
+  "last": 20,
+  "count": 20,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4137464A1",
+  "office": "EP",
+  "first": 1,
+  "last": 9,
+  "count": 9,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4049974A1",
+  "office": "EP",
+  "first": 1,
+  "last": 6,
+  "count": 6,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP3821844A1",
+  "office": "EP",
+  "first": 1,
+  "last": 15,
+  "count": 15,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP3786272A1",
+  "office": "EP",
+  "first": 1,
+  "last": 15,
+  "count": 15,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP3379621A1",
+  "office": "EP",
+  "first": 1,
+  "last": 12,
+  "count": 12,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP4059769A1",
+  "office": "EP",
+  "first": 1,
+  "last": 14,
+  "count": 14,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ },
+ {
+  "pub_number": "EP2620173A1",
+  "office": "EP",
+  "first": 1,
+  "last": 13,
+  "count": 13,
+  "canceled": [],
+  "gaps": [],
+  "unexplained": [],
+  "contiguous": true
+ }
+]
