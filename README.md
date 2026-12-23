@@ -3,6 +3,9 @@
 Checks the claims of published patent applications for defects, with a suggested rewrite for
 each finding. Runs offline: the deterministic checker needs no model, no key, no network.
 
+**Live:** https://imranrkhan13.github.io/claim-integrity/ (the app runs the same checks in the
+browser; `#doc=US20220240916A1` is a direct link to one application).
+
 ## What it checks
 
 | check | how | status |
@@ -172,15 +175,10 @@ itself; EP claim numbers are positional, because the extracted text does not car
 
 ## Deploying to GitHub Pages
 
+Published from this repository at https://imranrkhan13.github.io/claim-integrity/.
+
 The app is a static site. `vite.config.ts` sets `base` to `/claim-integrity/` for a project
 page (`VITE_BASE=/` overrides it for a root deploy), and `.github/workflows/pages.yml` builds
-`web/` and deploys `web/dist` on every push to `main`. Verified locally by serving the built
-app from a `/claim-integrity/` subpath: it loads, and the `#doc=` deep links work.
-
-```
-git init && git add . && git commit -m "Claim-integrity checker"
-git remote add origin git@github.com:imranrkhan13/claim-integrity.git
-git push -u origin main
-```
-
-Then Settings → Pages → Source: GitHub Actions. Nothing here has been pushed or deployed.
+`web/` and deploys `web/dist` on every push to `main`. The UI test serves the built app from
+the same `/claim-integrity/` subpath, so it exercises the deployed shape rather than a
+root-relative one.
