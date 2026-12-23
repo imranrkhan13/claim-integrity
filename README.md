@@ -69,6 +69,10 @@ of them.
   "tube-shaped", "polarized"). An unusual claim style will still produce noisy spans.
 - **Compound references** ("the proximal and distal ends") are split on and/or and each part
   is checked, so one introduced part satisfies the whole.
+- **A part-of-speech guard was tried and left off.** Requiring a determiner or preposition
+  before a bare introduction catches the same 38 faulty claims and adds five false alarms:
+  precision 0.974 to 0.864 with recall unchanged. It is in `src/checker.py`, commented out,
+  with the measurement beside it.
 - **Dependencies are the strong check** because they are decidable from the claim text: claim
   numbering, forward references, and multiple-dependent-on-multiple (EPC R.43(4), 35 USC
   112(e)). 48 faulty claims in 19 documents, all found, no false alarms.

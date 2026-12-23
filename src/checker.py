@@ -166,7 +166,8 @@ def introduced_anywhere(text, phrase, before_pos):
         if not (nxt=='' or nxt in FUNC or nxt.endswith(('ing','ed')) or not re.match(r'^[a-z]',nxt)):
             continue                      # the phrase is a modifier of the next noun
         # POS guard, measured and NOT enabled: requiring a determiner or preposition here
-        # rejects real bare-noun introductions and costs precision (0.97 -> 0.86 on 223 claims).
+        # rejects real bare-noun introductions. On the 222 labelled claims it catches the same
+        # 38 faulty claims and adds five false alarms: precision 0.974 -> 0.864, recall unchanged.
         # if not noun_position(before, after): continue
         return True
     return False
